@@ -20,6 +20,7 @@ Site institucional da **Urbano Moto Service** — moto frete profissional em **R
 ```
 index.html                                   → página principal do site
 cidades-atendidas/index.html                 → hub de cidades da região
+blog/index.html + blog/*/index.html          → artigos SEO/AEO/GEO (blog)
 entrega-rapida-por-motoboys-em-*/index.html  → página SEO por cidade (padrão Loggi)
 img/parceiros/                               → logomarcas de parceiros (seção "Parceiros e clientes")
 css/style.css                                → estilos (tema escuro + amarelo)
